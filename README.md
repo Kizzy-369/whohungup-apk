@@ -25,4 +25,4 @@ Apps installed from a file are blocked from becoming the phone app until you all
 ## Notes
 
 - Not on the Play Store. It is shared as a file, so Android may warn you before installing.
-- Version 0.2. Needs Android 10 or newer.
+- Version 0.3. Needs Android 10 or newer.
