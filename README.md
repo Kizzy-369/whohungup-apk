@@ -21,8 +21,9 @@ Apps installed from a file are blocked from becoming the phone app until you all
 
 - Your call history and notes stay on your phone.
 - The app never records call audio and has no internet access.
+- Android gives the default phone app camera access without asking. The camera runs only during a video call, while the call screen is open. Answering a video call turns it on; **Answer without video** keeps it off.
 
 ## Notes
 
 - Not on the Play Store. It is shared as a file, so Android may warn you before installing.
-- Version 0.5.1. Needs Android 10 or newer.
+- Version 0.7. Needs Android 10 or newer.
